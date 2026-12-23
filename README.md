@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello there, I'm JaimeTMelton807 📷
 
-<!--
-**JaimeTMelton807/JaimeTMelton807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · Swift & iOS
 
-Here are some ideas to get you started:
+I'm a ML engineer. Building one commit at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## When I'm not coding
+
+- Loves trail running
+- Collecting hobbies faster than time
+
+## Toolbox
+
+- `Python & SQL`
+- `JavaScript`
+- `TypeScript & React`
+- `TypeScript & Next.js`
+- `R`
+- `Zig`
+- `Go & Docker`
+
+## Who am I
+
+- 🌱 Learning Catalan and German
+- 🎯 Interested in distributed systems and self-hosting
+- 🔭 Currently building a browser extension
+- 💬 Ask me about developer tooling
